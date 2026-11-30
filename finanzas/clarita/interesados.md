@@ -46,11 +46,11 @@
 | 28 | Wijo | 29 nov | 2 | — | Pidió video o fotos | Video + precio pareja + fecha | Pendiente |
 | 29 | Karen (29 nov) — distinta de la #16 | 29 nov | ? | — | Pidió WhatsApp de entrada | Plantilla 1; el número se da al confirmar lo básico | Pendiente |
 | 30 | **E Castro** | 29 nov | 1 | — | Solo, **6 meses**; preguntó si tiene vista externa | $1.450.000 (6 m); casa compartida + reglas (aceptó); ventana hacia la fachada / la calle + requisitos + codeudor | Puede de 8–10 a.m. o desde las 5 p.m. → ofrecidas **lun 30, 9:30 a.m. o 5:00 p.m.** |
-| 31 | **Dubier** | 29 nov | 1 | — | Dio su WhatsApp (3226631856); tiene moto | Casa compartida + reglas ("ok entiendo"); moto $65.000; requisitos + codeudor | Solo puede mar 1 dic después de las 3 p.m. → Felipe le explicó que viaja desde fuera de Bogotá y le ofreció lun 30 o mié/vie |
+| 31 | **Dubier** | 29 nov | 1 | — | Dio su WhatsApp (3226631856); tiene moto | Casa compartida + reglas ("ok entiendo"); moto $65.000; requisitos + codeudor | Solo puede mar 1 dic después de las 3 p.m. → Felipe le explicó que viaja desde fuera de Bogotá y le ofreció lun 30 o mié/vie → **visita vie 4 dic, 9:00 a.m.** ("vale, muchas gracias"). Se le dijo que se separa con la firma y que si se toma antes se le avisa. Confirmación + dirección el jue 3 en la noche |
 
 **Nota — codeudor dueño de empresa (Héctor, Maiser), aprobado 2026-11-29 (ver ficha, requisito 7):** mismos requisitos que un empleado en documentos equivalentes y de fácil acceso: cédula + extractos de 3 meses (en vez de carta laboral) + certificado de Cámara de Comercio en línea (en vez de la llamada al empleador; ~$8.000, lo puede sacar cualquiera con el NIT) + DataCrédito/TransUnion en PDF con nombre. Sin RUT, declaración de renta ni bienes embargables.
 
-**Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: mié 2 o vie 4.
+**Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m.
 
 **Embudo Hab 3 (17–26 nov, dato de Felipe; del 26 al 29 nov se suman al menos 13 chats más, filas 19–31):** **35 chats abiertos** en Marketplace para la Hab 3 en 9 días (~4 por día). Felipe solo pidió ayuda con los que la necesitaban: la tabla de arriba (17 nuevos + Fabián, que volvió) son los que pasaron del primer mensaje o hicieron preguntas. Los otros ~18 **no respondieron después de la plantilla 1** (valor, servicios incluidos y "solo para ti o para dos personas?"). Resultado al 26 nov: 1 visita hecha (Fabián), 0 contratos; 4 descartes objetivos; silencio después de requisitos + codeudor en Jhoanly y Pedro, y después de la propuesta de separación en Héctor.
 
