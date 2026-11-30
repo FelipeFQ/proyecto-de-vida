@@ -34,7 +34,7 @@
 | 17 | Andrés (23 nov) — posiblemente otro Andrés | 23 nov | 2 | — | "Aceptas mascotas?" | No mascotas | ❌ Cerrado (mascota) |
 | 18 | Jair | 26 nov | 2 | — | — | Precio pareja + fecha | Pendiente |
 
-| 19 | Carlos (26 nov, "parce") — distinto del #14 | 26 nov | 1 | — | Desarrollador web, 42 años, va a montar un negocio en línea de clases de inglés; "no consumo ningún tipo de droga, ni siquiera bebo alcohol" | Plantilla 1 → casa compartida + reglas (aceptó) → escritorio + internet + requisitos + codeudor + visita sáb 28 AM | Sin registro de visita. Ojo: negocio nuevo → validar ingresos (extractos/RUT) y codeudor |
+| 19 | Carlos (26 nov, "parce") — distinto del #14 | 26 nov | 1 | — | Desarrollador web, 42 años, va a montar un negocio en línea de clases de inglés; "no consumo ningún tipo de droga, ni siquiera bebo alcohol" | Plantilla 1 → casa compartida + reglas (aceptó) → escritorio + internet + requisitos + codeudor + visita sáb 28 AM | ❌ No fue a la visita del sáb 28 |
 | 20 | Manuela | 28 nov | 2 + gato | — | "Seríais dos personas y un gatito" | No mascotas | ❌ Cerrado (mascota) |
 | 21 | Kary | 28 nov | 2 (pareja) | — | — | Recargo $300.000 por servicios → $1.800.000 / $1.750.000 a 6 m / $1.700.000 a 12 m + fecha | Pendiente |
 | 22 | Oscar | 28 nov | 1 (inferido) | "Para cuándo está disponible" → inmediata | Tiene moto | Moto $65.000/mes + fecha → entrega inmediata + casa compartida + reglas | Pendiente |
@@ -45,10 +45,10 @@
 | 27 | Eglys | 29 nov | 2 (pareja) | Enero 2027 | — | Precio pareja; no se separa sin contrato; se le escribe a mediados de diciembre | Lista enero (contactar ~15 dic) |
 | 28 | Wijo | 29 nov | 2 | — | Pidió video o fotos | Video + precio pareja + fecha | Pendiente |
 | 29 | Karen (29 nov) — distinta de la #16 | 29 nov | ? | — | Pidió WhatsApp de entrada | Plantilla 1; el número se da al confirmar lo básico | Pendiente |
-| 30 | **E Castro** | 29 nov | 1 | — | Solo, **6 meses**; preguntó si tiene vista externa | $1.450.000 (6 m); casa compartida + reglas (aceptó); ventana (Felipe completa hacia dónde da) + requisitos + codeudor | Puede de 8–10 a.m. o desde las 5 p.m. → ofrecidas **lun 30, 9:30 a.m. o 5:00 p.m.** |
+| 30 | **E Castro** | 29 nov | 1 | — | Solo, **6 meses**; preguntó si tiene vista externa | $1.450.000 (6 m); casa compartida + reglas (aceptó); ventana hacia la fachada / la calle + requisitos + codeudor | Puede de 8–10 a.m. o desde las 5 p.m. → ofrecidas **lun 30, 9:30 a.m. o 5:00 p.m.** |
 | 31 | **Dubier** | 29 nov | 1 | — | Dio su WhatsApp (3226631856); tiene moto | Casa compartida + reglas ("ok entiendo"); moto $65.000; requisitos + codeudor | Solo puede mar 1 dic después de las 3 p.m. → Felipe le explicó que viaja desde fuera de Bogotá y le ofreció lun 30 o mié/vie |
 
-**Nota — codeudor dueño de empresa (Héctor, Maiser), propuesta pendiente de aprobar en la ficha:** mismos requisitos que un empleado en documentos equivalentes y de fácil acceso: cédula + extractos de 3 meses (en vez de carta laboral) + certificado de Cámara de Comercio en línea (en vez de la llamada al empleador; ~$8.000, lo puede sacar cualquiera con el NIT) + DataCrédito/TransUnion en PDF con nombre. Sin RUT, declaración de renta ni bienes embargables.
+**Nota — codeudor dueño de empresa (Héctor, Maiser), aprobado 2026-11-29 (ver ficha, requisito 7):** mismos requisitos que un empleado en documentos equivalentes y de fácil acceso: cédula + extractos de 3 meses (en vez de carta laboral) + certificado de Cámara de Comercio en línea (en vez de la llamada al empleador; ~$8.000, lo puede sacar cualquiera con el NIT) + DataCrédito/TransUnion en PDF con nombre. Sin RUT, declaración de renta ni bienes embargables.
 
 **Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: mié 2 o vie 4.
 
