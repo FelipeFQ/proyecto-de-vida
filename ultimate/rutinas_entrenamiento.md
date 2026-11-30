@@ -4,7 +4,25 @@
 
 ---
 
-## Distribución Semanal — Tenjo Q4 2026 (desde oct 2026) — ACTIVA
+## Distribución Semanal — Fase 1, del 30 nov al 15 dic 2026 — ACTIVA
+*Definida en la sesión Consejero del 29–30 nov. Está en Calendar hasta el 15 dic. Principio: empezar pequeño, así que lo único nuevo es la fuerza, que es lo que pidió Sonia.*
+
+| Día | 7:00 (después de la rehab de las 6:30) | Noche |
+|---|---|---|
+| **Lunes** | Cardio de bajo impacto, 7:00–7:45 | — |
+| **Martes** | — | Campo, grupo Tenjo, 19:00–21:00 |
+| **Miércoles** | **Fuerza full body**, 7:00–8:15 | — |
+| **Jueves** | — | Campo, grupo Tenjo, 19:00–21:00 |
+| **Viernes** | — | Campo, grupo Tenjo, 19:00–21:00 |
+| **Sábado** | **Fuerza full body**, 7:00–8:15 | — |
+| **Domingo** | Descanso completo | — |
+
+- **Opcional, fuera del horario fijo:** un segundo cardio el miércoles o el jueves en la mañana. No se agenda; primero se afianza lo básico.
+- **Fin del campo:** entre el vie 11 y el mar 15 dic. Felipe le pregunta al profesor el mar 1 dic.
+- **Fase 2 (después del campo, por diseñar):** lunes de pliometría desde la fase 1 (aterrizaje y amortiguación, no reactiva, por la pubalgia) + sprints · cardio mar/jue · fuerza mié/sáb · domingo de descanso.
+- **Enero 2027:** vuelve Makawua los domingos. Se rediseña; probablemente el campo de Tenjo pierde un día.
+
+## Distribución Semanal — Tenjo Q4 2026 (oct–29 nov 2026) — HISTÓRICA
 
 Contexto: regreso tras ~4 meses sin entrenar, hombro 6/10. Entrenador nuevo en Tenjo. Felipe rinde mejor si entrenar es lo primero del día. Encaje con el resto de la semana: `_perfil/manual_operativo.md` → Modo Tenjo Q4.
 

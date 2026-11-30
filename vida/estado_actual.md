@@ -318,7 +318,7 @@ Todos los días: rehab + ejercicios de la fisio · Marketplace 11/14/18 · celul
 
 | Restricción | Detalle |
 |---|---|
-| **Cuerpo** | Hombro 8/10 (25 oct), escápula y pubalgia a vigilar. Sin press por encima de la cabeza hasta el control con Sonia (a más tardar vie 6 nov). Rampa obligatoria antes de cargar. |
+| **Cuerpo** | Hombro y escápula con mucha mejoría (control con Sonia, nov). Sonia autorizó todas las rutinas. Pubalgia a vigilar. Fase 1 de entrenamiento desde el 30 nov: cardio lun, fuerza mié/sáb, campo mar/jue/vie (ver `ultimate/rutinas_entrenamiento.md`). |
 | **Tiempo** | Sin obra. Cinco frentes en paralelo (La Clarita, coaching, cuerpo, YouTube, Carmen de Apicalá). La Clarita a 1–2 h por trayecto — solo lun PM + sáb AM (sprint diario hasta 14 oct). Cadencia Modo Tenjo Q4 desde 15 oct. |
 | **Caja** | Colchón por recalcular (ver Finanzas). Sin margen para gastos no planificados. Alarma <$1.5M. |
 | **Ubicación** | De vuelta en Tenjo (septiembre 2026). Ventana Tenjo abierta — sin excusa estructural para la captación presencial. |
