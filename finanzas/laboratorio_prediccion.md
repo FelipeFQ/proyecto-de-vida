@@ -215,7 +215,7 @@ Las filas marcadas como **referencia** son anteriores al sistema y **no cuentan*
 
 | # | Votación | Mayoría | Bloque del favorito (escaños) | Vetos anotados antes | Favorito mercado (precio) | Rival (precio) | ¿Cumple? | Intuición (antes del resultado) | Dinero | Resultado | P&L |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| H2-1 | España, generales (29 nov 2026) | 176 de 350 | Por llenar con el escrutinio (PP + Vox; encuestas privadas: 187–190) | Por anotar antes de mirar el mercado: Junts y PNV han rechazado gobiernos con Vox | Feijóo ~90% (27 nov, según Felipe) | Sánchez (por llenar) | Por decidir con el escrutinio | Ver abajo | USD 10 real si cumple | | |
+| H2-1 | España, generales (29 nov 2026) | 176 de 350 | PP 132 + Vox 52 = **184** (186 con los 2 de UPN), con el 99% escrutado (The Objective, eldiario.es; pendiente el escrutinio oficial de la JEC) | Junts y PNV han rechazado gobiernos con Vox | Feijóo ~90% (27 nov, según Felipe) | Sánchez ~10¢ | **No cumple:** el bloque del favorito pasa de 176, así que el mercado está alineado | PP + Vox no llegan a 176 → **falló** | Ninguno (no se operó) | PP 32,5% · PSOE 28,9% · Vox 16,1%. PSOE 116 escaños | $0 |
 | H2-P1 | Israel, Knesset (27 oct 2026) | 61 de 120 | Eisenkot: bloque de 48 + otros por verificar · Netanyahu: bloque de 53 | Por verificar | Eisenkot ~80% (27 nov, según Felipe; no verificado) | Netanyahu ~20% | Papel. Se opera solo si el bloque de Eisenkot no tiene una suma posible para llegar a 61 | No registrada | Ninguno (papel) | | |
 
 **Regla de España, escrita antes del escrutinio (27 nov):**
@@ -226,4 +226,6 @@ Las filas marcadas como **referencia** son anteriores al sistema y **no cuentan*
 | Menos de 176, Feijóo depende de Junts o del PNV, y sigue con ≥65% | USD 10 a Sánchez, mantenido hasta la resolución |
 
 **Intuición de Felipe (27 nov, antes del resultado):** "PP y Vox no van a llegar a los 176." Sobre quién termina de presidente: el pueblo español quiere un cambio, pero no hacia la derecha del todo; si PP + Vox no llegan a 176, la más favorecida sería Ada Colau, y la segunda opción Pedro Sánchez. Si después del escrutinio Polymarket sigue siendo Feijóo contra Sánchez, la apuesta correcta es Sánchez, porque el PSOE, como fuerza grande, es el que más fácil reúne a los partidos pequeños.
+**Cierre (30 nov):** PP + Vox sacaron 184 escaños; las encuestas privadas daban 187–190 (error de ~3–6 escaños, en la dirección de menos derecha, pero sin cruzar el 176). No se operó, y fue lo correcto: apostar a Sánchez a ~10¢ antes del resultado, como se consideró el 29 nov, habría sido una pérdida total. La intuición (no llegan a 176) falló. No cuenta como observación de la H2, porque la condición de entrada no se activó.
+
 *Nota del Consejero:* según lo verificado hasta el 27 nov, Colau no encabeza ninguna lista al Congreso y no aparece como candidata a la investidura. Se registra la intuición tal como la dijo Felipe.
