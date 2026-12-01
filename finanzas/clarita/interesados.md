@@ -55,7 +55,7 @@
 **Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m. David (29 nov): vie 4 dic, 10:00 a.m.
 
 **Actualización 2026-12-01:**
-- **Héctor (#8):** pasó casi todos los papeles; solo faltan la cédula y los extractos de su codeudor. Luego: borrador de contrato + pagaré para autenticar en notaría. Entrada **15–20 dic**. Escenario ideal: otra persona firma la 202 (Hab 3) antes del 20 dic y Héctor se queda con la 201 (Hab 4), que tendría que estar lista el 20 dic. El contrato se imprime solo cuando se sepa la habitación y la fecha. Su firma es el gatillo de la inversión de diciembre.
+- **Héctor (#8) → 201 (Hab 4).** Documentos completos el 1 dic (incluidos extractos ago–oct y cédula del codeudor; Felipe los revisa). 2 dic: borrador de contrato + pagaré para autenticar. Firma esperada vie 4–lun 7 dic; entrada 15–20 dic. La 202 (Hab 3) sigue publicada. Su firma es el gatillo de la inversión de diciembre.
 - **Fabián (#6):** ❌ Perdido — no consiguió codeudor.
 - **Paola (#26):** sin avance.
 - **Maiser (#23):** visita vie 4 dic (por confirmar).

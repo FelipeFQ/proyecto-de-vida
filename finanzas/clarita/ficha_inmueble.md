@@ -23,8 +23,8 @@
 |---|---|---|---|---|
 | 1 | 302 | A | ✅ Arrendada — Javier Roa, desde 15 sep 2026 (inquilino de ~3 años, tarifa especial) | $1.250.000 |
 | 2 | 301 | A | ✅ Arrendada — Alejandro y Ximena hasta el 5–6 ene 2027 (terminación por mutuo acuerdo, ver `inquilinos.md`). **Se publica a fin de diciembre, disponible desde el 10 ene 2027** | $1.750.000 + moto $65.000 |
-| 3 | 202 | A | Lista desde el 17 nov 2026; anuncio publicado la noche del 17 nov. Ventana grande hacia la fachada. Héctor en firma (entrada 15–20 dic); si otra persona firma antes del 20 dic, Héctor pasa a la 201 | $1.500.000 |
-| 4 | 201 | A | Por amoblar — propuesta de diciembre (ver `administracion_propiedad.md`). Escenario ideal: lista el 20 dic para Héctor; base: ~2 ene | $1.500.000 publicado (rendición asume mínimo $1.350.000) |
+| 3 | 202 | A | Disponible — lista desde el 17 nov 2026; sigue publicada. Ventana grande hacia la fachada | $1.500.000 |
+| 4 | 201 | A | **Héctor** (decidido 2026-12-01; documentos completos el 1 dic, firma esperada 4–7 dic, entrada 15–20 dic). Por amoblar: lista a más tardar el 20 dic | $1.500.000 publicado (rendición asume mínimo $1.350.000) |
 | 5 | 303 | B | Lista físicamente; por dotar (mueble a la medida clóset + escritorio, base cama, colchón, silla, TV, mesa de noche, lámparas, ropa de cama, accesorios de baño) → ~mediados de ene 2027 | $1.100.000 (decidido 2026-12-01) |
 | 6 | 203 | B | Por adecuar — inicios de 2027; comparte la cocina con la 303 | ~$1.100.000 (proyectado) |
 | 7 | — | — | Bodega de objetos de los abuelos (1–2 años) | ~$1.400.000 (proyectado) |

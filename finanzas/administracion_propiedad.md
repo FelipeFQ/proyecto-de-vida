@@ -110,7 +110,7 @@ Cuenta de la casa (Nu abuela): Principal $2.962.047 · Reparaciones $27.525 · P
 
 **Occidente — reembolso mal aplicado:** Mercado Libre reembolsó $818.155 (compra #2000015359553827 del 5 oct: gabinete, minibar, colchón). El banco lo aplicó como abono al saldo y dejó la compra diferida a 18 cuotas al 28,44 % EA (saldo $772.702). Pendiente: pedir la devolución de los intereses cobrados sobre esa compra.
 
-**Gatillo:** firma de Héctor (202 o 201). Escenario ideal: otra persona firma la 202 antes del 20 dic → Héctor en la 201, lista el 20 dic.
+**Gatillo:** firma de Héctor en la 201 (esperada vie 4–lun 7 dic). La 201 debe estar lista a más tardar el 20 dic; la 202 sigue publicada. Lo que se le pide al abuelo (versión corta de la página, 2026-12-01): (1) pagar las 3 tarjetas al firmar Héctor; (2) pedir aumento de cupo en Occidente con carta + desprendible de pensión a más tardar el vie 11 dic. Calendario, cuotas y origen de la plata quedan para Felipe, no van en la página.
 
 **Paquete (~$16,6M):** con tarjeta $14,6M = 201 $5,9M + 303 $3,4M + cocina compartida $0,76M + lavadora Whirlpool 20 kg y monedero $4,54M. En efectivo ~$2,02M = mueble a la medida de la 303 ~$1,2M (por cotizar el 2 dic) + extintores, punto ecológico y letreros ~$0,5M + cortinas, llaves y arreglo del microondas ~$0,32M. Lavadora y monedero = necesidad operativa (decisión de Felipe 2026-12-01: no compiten con las habitaciones). TV en la 303 sí (ayuda a arrendar).
 
