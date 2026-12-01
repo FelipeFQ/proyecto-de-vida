@@ -92,8 +92,35 @@ Nota: la rendición asume Hab 3–4 a $1.35M. El precio publicado hoy es $1.5M (
 - [ ] Fecha realista de entrega de Hab 4.
 - [x] Definir estructura de gastos operativos → $3.04M/mes con 6 inquilinos (rendición, 30 sep 2026).
 
+## PROPUESTA DE DICIEMBRE 2026 — AMOBLADO 201 + 303 + LAVANDERÍA (pendiente de decisión del abuelo)
+*Armada en sesión Consejero 2026-12-01. Página para el abuelo: https://claude.ai/artifact/K3b1utfnfH4KoUmbSni8nM*
+
+**Numeración:** Hab 1 = 302 · Hab 2 = 301 · Hab 3 = 202 · Hab 4 = 201 · Hab 5 = 303 · Hab 6 = 203.
+
+**Regla de comunicación con el abuelo (decidida 2026-12-01):** con el abuelo se habla lo financiero; lo operativo (inquilinos, convivencia, rotación) lo resuelve Felipe como administrador sin escalarlo. Si un hecho operativo afecta los ingresos, entra en lo financiero como una línea (ej. "rotación prevista"), sin la historia.
+
+**Tarjetas al 1 dic 2026:**
+| Tarjeta | Cupo total | Deuda | Cupo libre |
+|---|---|---|---|
+| Occidente (abuelo) | $7.364.000 | ~$5.944.000 (saldo al corte 31 oct $7.202.843 − pago 17 nov $1.259.000; sin compras en nov) | ~$1.420.000 |
+| Nu abuelo | $3.600.000 | $3.309.164 (corte 24 nov) | $290.836 |
+| Nu abuela | $1.800.000 | $1.551.617 | $248.383 (pago mínimo $419.048, límite 21 dic) |
+| **Total** | **$12.764.000** | **~$10.805.000** | ~$1.960.000 |
+Cuenta de la casa (Nu abuela): Principal $2.962.047 · Reparaciones $27.525 · Predial $66.953.
+
+**Occidente — reembolso mal aplicado:** Mercado Libre reembolsó $818.155 (compra #2000015359553827 del 5 oct: gabinete, minibar, colchón). El banco lo aplicó como abono al saldo y dejó la compra diferida a 18 cuotas al 28,44 % EA (saldo $772.702). Pendiente: pedir la devolución de los intereses cobrados sobre esa compra.
+
+**Gatillo:** firma de Héctor (202 o 201). Escenario ideal: otra persona firma la 202 antes del 20 dic → Héctor en la 201, lista el 20 dic.
+
+**Paquete (~$16,6M):** con tarjeta $14,6M = 201 $5,9M + 303 $3,4M + cocina compartida $0,76M + lavadora Whirlpool 20 kg y monedero $4,54M. En efectivo ~$2,02M = mueble a la medida de la 303 ~$1,2M (por cotizar el 2 dic) + extintores, punto ecológico y letreros ~$0,5M + cortinas, llaves y arreglo del microondas ~$0,32M. Lavadora y monedero = necesidad operativa (decisión de Felipe 2026-12-01: no compiten con las habitaciones). TV en la 303 sí (ayuda a arrendar).
+
+**Plan de pago:** (1) al firmar Héctor (~8 dic) pagar las 3 tarjetas ($10,8M, adelanto de deuda existente) → cupo libre $12,764M; (2) ~9–10 dic comprar 201 + lavadora ($10,44M); (3) ~10–11 dic el abuelo pide aumento de cupo en Occidente (~$3M, con desprendible de pensión) — en Nu el aumento es automático, no se pide; (4) con el aumento, comprar 303 + cocina ($4,16M); (5) siempre el mayor número de cuotas sin interés (ideal 12). Plata del abuelo: ~$11,2M con aumento / ~$13,1M sin él (ya descontados $1,6M de la Principal; quedan ~$1,36M de colchón para enero).
+
+**Retorno:** 201 ~$950k/mes, 303 ~$700k/mes, lavadora ~$100k/mes para los abuelos → ~$1,75M/mes; recuperación ~9–10 meses. A 12 cuotas (~$1,22M/mes) la casa paga sola las compras desde 4 habitaciones ocupadas.
+
 ## HISTORIAL DE ACTUALIZACIONES
 - Abril 2026: Documento creado con datos base reales.
 - Sep 2026 (30): Rendición de cuentas construida con 24 pagos soportados. Capacidad corregida a 7 habitaciones. El modelo de comisión 10/20/30% sobre neto reemplaza la referencia del 25%. Préstamo de mamá documentado. Lavandería con monedero.
 - Oct 2026 (02): Coliving operando. Hab 1 arrendada. Marketplace activo desde 23 sep. Creada la skill /clarita y los archivos de estado en finanzas/clarita/.
 - Nov 2026 (02): Rendición de octubre actualizada; Hab 1 y Hab 2 con contrato firmado. Humedad: entra de la terraza al techo del cuarto de Javier; don Germán la revisa el mar 3 nov, y un muchacho que él lleva revisa la bomba. Si la reparación es mayor, se cotiza por escrito y la decide el abuelo.
+- Dic 2026 (01): Propuesta de diciembre (201 + 303 + lavandería) con pago de tarjetas y aumento de cupo; terminación de la Hab 301 en enero; numeración por puerta.

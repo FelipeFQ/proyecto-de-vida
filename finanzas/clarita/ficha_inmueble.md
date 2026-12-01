@@ -1,6 +1,6 @@
 # FICHA DEL INMUEBLE — Coliving La Clarita
 *Fuente única de datos de la propiedad. Toda respuesta a interesados sale de aquí — si un dato cambia, se cambia aquí primero.*
-*Última actualización: 2026-11-18*
+*Última actualización: 2026-12-01*
 
 ---
 
@@ -19,15 +19,15 @@
 
 ## Unidades
 
-| Hab | Tipo | Estado | Canon |
-|---|---|---|---|
-| 1 | A | ✅ Arrendada — Javier Roa, desde 15 sep 2026 (inquilino de ~3 años, tarifa especial) | $1.250.000 |
-| 2 | A | ✅ Arrendada — Alejandro y Ximena, entregada sáb 31 oct 2026, 6 meses | $1.750.000 + moto $65.000 |
-| 3 | A | Disponible — **lista para entrega inmediata desde el 17 nov 2026**; anuncio publicado la noche del 17 nov. Ventana grande hacia la fachada (da a la calle) | $1.500.000 |
-| 4 | A | Disponible — fecha de entrega por definir | $1.500.000 publicado (rendición asume mínimo $1.350.000) |
-| 5 | B | Por adecuar — se habilita tras arrendar las Tipo A | ~$1.100.000 (proyectado) |
-| 6 | B | Por adecuar — se habilita tras arrendar las Tipo A | ~$1.100.000 (proyectado) |
-| 7 | — | Bodega de objetos de los abuelos (1–2 años) | ~$1.400.000 (proyectado) |
+| Hab | Puerta | Tipo | Estado | Canon |
+|---|---|---|---|---|
+| 1 | 302 | A | ✅ Arrendada — Javier Roa, desde 15 sep 2026 (inquilino de ~3 años, tarifa especial) | $1.250.000 |
+| 2 | 301 | A | ✅ Arrendada — Alejandro y Ximena hasta el 5–6 ene 2027 (terminación por mutuo acuerdo, ver `inquilinos.md`). **Se publica a fin de diciembre, disponible desde el 10 ene 2027** | $1.750.000 + moto $65.000 |
+| 3 | 202 | A | Lista desde el 17 nov 2026; anuncio publicado la noche del 17 nov. Ventana grande hacia la fachada. Héctor en firma (entrada 15–20 dic); si otra persona firma antes del 20 dic, Héctor pasa a la 201 | $1.500.000 |
+| 4 | 201 | A | Por amoblar — propuesta de diciembre (ver `administracion_propiedad.md`). Escenario ideal: lista el 20 dic para Héctor; base: ~2 ene | $1.500.000 publicado (rendición asume mínimo $1.350.000) |
+| 5 | 303 | B | Lista físicamente; por dotar (mueble a la medida clóset + escritorio, base cama, colchón, silla, TV, mesa de noche, lámparas, ropa de cama, accesorios de baño) → ~mediados de ene 2027 | $1.100.000 (decidido 2026-12-01) |
+| 6 | 203 | B | Por adecuar — inicios de 2027; comparte la cocina con la 303 | ~$1.100.000 (proyectado) |
+| 7 | — | — | Bodega de objetos de los abuelos (1–2 años) | ~$1.400.000 (proyectado) |
 
 - **Tipo A ("mini apartaestudio"):** ~18 m², baño privado interno, cocineta integral privada 1.2 m.
 - **Tipo B:** ~9 m², baño de uso exclusivo fuera de la habitación, cocina compartida solo entre habitaciones Tipo B.
@@ -39,6 +39,8 @@
 **Decisión 2026-10-14:** Hab 2 se entrega desde el **24 oct**. Muebles comprados en Mercado Libre; escritorio y clóset ya armados. Faltan base cama, colchón, nevera y microondas (llegan 16–21 oct) + filtro de agua; Felipe arma en un día. Si el 21 oct falta algo, avisar ese mismo día a quien esté en proceso. En mensajes: "la entrega es a partir del 24 de octubre". Hab 3: sin muebles; depende de arrendar la Hab 2 (estimado mediados de nov). Al armarla: tomar fotos para reemplazar las del anuncio (hoy son de la Hab 1).
 
 **Dotación Tipo A:** cama semidoble (colchón pullman + protector), mesa de noche + lámpara, escritorio 120 cm + silla ergonómica + lámpara, clóset 120 cm, TV 32" smart con soporte, nevera minibar, microondas, filtro de agua, vajilla 2 puestos y utensilios, mesón abatible, baño con accesorios completos. Inventario y costos reales: hoja *Mobiliario* de `Rendicion_Cuentas_La_Clarita.xlsx`.
+
+**Cocina compartida Tipo B (303 + 203):** ya tiene estufa, mesón, nevera grande y microondas (requiere reparación: algunos botones no sirven). Falta: filtro de agua, ollas, cubiertos, vajilla, utensilios, licuadora.
 
 **Zonas comunes:** lavandería en terraza (todas las habitaciones), baño social 1er piso, zona multifuncional 1er piso (12 m²), patio lounge 2º piso, terraza descubierta (36 m²), cámaras en zonas comunes.
 

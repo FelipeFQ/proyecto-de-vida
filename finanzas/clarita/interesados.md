@@ -1,6 +1,6 @@
 # INTERESADOS — Coliving La Clarita
 *Solo se registran interesados calificados (respondieron después del primer mensaje o agendaron visita). Los chats que solo enviaron "¿sigue disponible?" no entran.*
-*Última actualización: 2026-11-26*
+*Última actualización: 2026-12-01*
 
 **Etapas:** Calificado → Visita agendada → Visita hecha → Documentos → Contrato → ✅ Firmado / ❌ Perdido
 
@@ -53,6 +53,13 @@
 **Nota — codeudor dueño de empresa (Héctor, Maiser), aprobado 2026-11-29 (ver ficha, requisito 7):** mismos requisitos que un empleado en documentos equivalentes y de fácil acceso: cédula + extractos de 3 meses (en vez de carta laboral) + certificado de Cámara de Comercio en línea (en vez de la llamada al empleador; ~$8.000, lo puede sacar cualquiera con el NIT) + DataCrédito/TransUnion en PDF con nombre. Sin RUT, declaración de renta ni bienes embargables.
 
 **Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m. David (29 nov): vie 4 dic, 10:00 a.m.
+
+**Actualización 2026-12-01:**
+- **Héctor (#8):** pasó casi todos los papeles; solo faltan la cédula y los extractos de su codeudor. Luego: borrador de contrato + pagaré para autenticar en notaría. Entrada **15–20 dic**. Escenario ideal: otra persona firma la 202 (Hab 3) antes del 20 dic y Héctor se queda con la 201 (Hab 4), que tendría que estar lista el 20 dic. El contrato se imprime solo cuando se sepa la habitación y la fecha. Su firma es el gatillo de la inversión de diciembre.
+- **Fabián (#6):** ❌ Perdido — no consiguió codeudor.
+- **Paola (#26):** sin avance.
+- **Maiser (#23):** visita vie 4 dic (por confirmar).
+- **Eglys (#27) y Andrés (#32):** quieren saber qué hay disponible para el 1 ene; contactar ~15 dic con la 201/303 (y la 301 desde el 10 ene; Eglys es pareja → encaja en la 301).
 
 **Embudo Hab 3 (17–26 nov, dato de Felipe; del 26 al 29 nov se suman al menos 13 chats más, filas 19–31):** **35 chats abiertos** en Marketplace para la Hab 3 en 9 días (~4 por día). Felipe solo pidió ayuda con los que la necesitaban: la tabla de arriba (17 nuevos + Fabián, que volvió) son los que pasaron del primer mensaje o hicieron preguntas. Los otros ~18 **no respondieron después de la plantilla 1** (valor, servicios incluidos y "solo para ti o para dos personas?"). Resultado al 26 nov: 1 visita hecha (Fabián), 0 contratos; 4 descartes objetivos; silencio después de requisitos + codeudor en Jhoanly y Pedro, y después de la propuesta de separación en Héctor.
 
