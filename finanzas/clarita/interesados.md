@@ -40,7 +40,7 @@
 | 22 | Oscar | 28 nov | 1 (inferido) | "Para cuándo está disponible" → inmediata | Tiene moto | Moto $65.000/mes + fecha → entrega inmediata + casa compartida + reglas | Pendiente |
 | 23 | **Maiser** | 29 nov | 2 (él + compañero de trabajo, no pareja) | **Miércoles 2 dic** | "Tenemos todo" salvo el codeudor; codeudor = su jefe, dueño de la empresa donde trabaja. Creía que la Cámara de Comercio era presencial; al jefe le queda difícil ir a notaría | Precio 2 personas; casa compartida + reglas + requisitos de cada uno + codeudor (documentos simplificados: cédula, extractos 3 m, Cámara de Comercio en línea, TransUnion en PDF); pagaré autenticado en notaría = innegociable (puede ir solo, ~15 min); WhatsApp de Felipe dado tras pasar el filtro | Ajustando horarios para visitar lun 30. Firma el miércoles solo si el codeudor entrega todo lun–mar. Los dos firman y presentan documentos |
 | 24 | Danna | 29 nov | 2 | — | "Estoy interesada, para dos personas" | Plantilla 1 con precio pareja + fecha | Pendiente |
-| 25 | David (29 nov) — tercer David | 29 nov | 1 | — | "Me gustaría ir a verlo"; preguntó si viene amoblado | Lo básico + "solo o dos?" → dotación + casa compartida + reglas | Pendiente |
+| 25 | David (29 nov) — tercer David | 29 nov | 1 | — | "Me gustaría ir a verlo"; preguntó si viene amoblado | Lo básico + "solo o dos?" → dotación + casa compartida + reglas → 1 dic: pidió requisitos, visita y fecha → requisitos + codeudor + entrega inmediata | **Visita vie 4 dic, 10:00 a.m.** (después de Dubier a las 9:00) |
 | 26 | **Paola** | 29 nov | 2 | **Esta semana** | Pidió video; barrio, piso, requisitos | Precio pareja; video; casa compartida + reglas ("Sí sr"); barrio + link + requisitos de cada uno + codeudor + visita lun 30 | Pendiente hora de visita |
 | 27 | Eglys | 29 nov | 2 (pareja) | Enero 2027 | — | Precio pareja; no se separa sin contrato; se le escribe a mediados de diciembre | Lista enero (contactar ~15 dic) |
 | 28 | Wijo | 29 nov | 2 | — | Pidió video o fotos | Video + precio pareja + fecha | Pendiente |
@@ -52,7 +52,7 @@
 
 **Nota — codeudor dueño de empresa (Héctor, Maiser), aprobado 2026-11-29 (ver ficha, requisito 7):** mismos requisitos que un empleado en documentos equivalentes y de fácil acceso: cédula + extractos de 3 meses (en vez de carta laboral) + certificado de Cámara de Comercio en línea (en vez de la llamada al empleador; ~$8.000, lo puede sacar cualquiera con el NIT) + DataCrédito/TransUnion en PDF con nombre. Sin RUT, declaración de renta ni bienes embargables.
 
-**Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m.
+**Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m. David (29 nov): vie 4 dic, 10:00 a.m.
 
 **Embudo Hab 3 (17–26 nov, dato de Felipe; del 26 al 29 nov se suman al menos 13 chats más, filas 19–31):** **35 chats abiertos** en Marketplace para la Hab 3 en 9 días (~4 por día). Felipe solo pidió ayuda con los que la necesitaban: la tabla de arriba (17 nuevos + Fabián, que volvió) son los que pasaron del primer mensaje o hicieron preguntas. Los otros ~18 **no respondieron después de la plantilla 1** (valor, servicios incluidos y "solo para ti o para dos personas?"). Resultado al 26 nov: 1 visita hecha (Fabián), 0 contratos; 4 descartes objetivos; silencio después de requisitos + codeudor en Jhoanly y Pedro, y después de la propuesta de separación en Héctor.
 
