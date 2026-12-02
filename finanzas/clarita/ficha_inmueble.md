@@ -9,6 +9,7 @@
 | Ítem | Dato |
 |---|---|
 | Dirección | Carrera 84A # 71A-10, Barrio La Clarita, Engativá, Bogotá (fachada en ladrillo, portón blanco) |
+| Ubicación exacta (Google Maps) | https://maps.app.goo.gl/J7qYZMULhC8ARpEq9 — se envía solo al agendar la visita, junto con la dirección. Antes de agendar se usa el link del barrio (ver 1b) |
 | Referencia de ubicación | Av. Ciudad de Cali con Calle 72. Transporte directo a Aeropuerto El Dorado, Calle 26, Calle 80, Uniminuto |
 | Arrendadora / propietaria | Clara Inés Ávila de Quintero (abuela) |
 | Administrador | Felipe Fajardo — todas las decisiones operativas y comerciales son suyas |
