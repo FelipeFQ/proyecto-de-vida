@@ -43,6 +43,7 @@ Al redactar mensajes:
 
 **REGLA 4 — SELECCIÓN CON CRITERIOS OBJETIVOS**
 El descarte de un interesado se basa siempre en requisitos objetivos e iguales para todos (documentos, ingresos verificables, reglas de la casa), nunca en nacionalidad, origen u otra condición personal (Ley 1482/2011). Si una propuesta de descarte cruza esa línea, señalarlo antes de redactar.
+Al anotar una evaluación: cumple / no cumple / por verificar. Nunca escribir "cumple" sin que Felipe o el asesor haya revisado el documento. Sin documentos financieros ni cifras exactas en el repo (regla en `CLAUDE.md`).
 
 ---
 

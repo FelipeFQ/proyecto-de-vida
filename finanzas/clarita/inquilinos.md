@@ -113,3 +113,4 @@
 - **Salida:** preaviso de 30 días. Inspección con el inventario de la Sección III del contrato y registro fotográfico.
 - **Cobro:** recordatorio el día 1 del periodo de pago. Recargo de $50.000 desde el día 6.
 - **Riesgo Hab 301 (2026-11-12):** el ingreso fuerte de Alejandro llega ~el 22 y su fecha de pago es del 6 al 10. Si diciembre también se atrasa, ya es un patrón → conversación directa + mención de la codeudora (Ivonne). Escalera si no cumple el acuerdo de nov: sin abono el lun 16 AM → mensaje privado preguntando cuándo lo hace; sin respuesta ni pago → llamada; si pasa el 25 sin saldo → aviso escrito por privado (cláusula décima) y contacto con la codeudora. Avisos formales siempre por chat privado, nunca en el grupo.
+- **Hab 301, ingreso de Ximena:** su contrato de aprendizaje termina el 31 dic 2026. Preguntar en diciembre cómo seguirán sus ingresos desde enero. Ya hubo mora en noviembre.

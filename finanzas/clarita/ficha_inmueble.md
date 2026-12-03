@@ -93,6 +93,8 @@
 
 **Criterio de selección:** los mismos requisitos objetivos para todos. Se descarta por requisitos no cumplidos o información inconsistente, nunca por nacionalidad, origen u otra condición personal (Ley 1482/2011).
 
+**Cómo se anota la verificación (2026-12-03):** por cada inquilino y codeudor se escribe: ingresos / historial crediticio / respaldo → cumple, no cumple o por verificar, con la fecha, el documento revisado y quién lo revisó. Sin salarios, puntajes ni saldos exactos. Los documentos financieros se guardan fuera de la carpeta del repo. Regla completa en `CLAUDE.md`.
+
 ---
 
 ## Plantillas de mensajes
