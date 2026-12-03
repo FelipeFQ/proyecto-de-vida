@@ -54,11 +54,11 @@
 | 36 | Fernando | 1 dic | ? | — | Pidió requisitos de entrada | Plantilla 1 + requisitos + codeudor + "solo o dos?" | Pendiente |
 | 37 | Nadia | 2 dic | 1 | — | Pidió requisitos | Requisitos + codeudor + fecha | Pendiente |
 | 38 | Javier (2 dic) | 2 dic | 2 (él + hija de 11 años) | Inmediato, 3 meses (compra apartamento) | Ofreció pagar los 3 meses por adelantado | Escala de plazos; casa solo para adultos (el pago anticipado no cambia la regla) | ❌ Cerrado (menor de edad) |
-| 39 | **Alejandra (2 dic)** | 2 dic | 1 (hijo de visita ocasional) | Lo antes posible / este fin de semana | Moto; pidió garantía de cupo y preguntó por visitas | Moto $65.000 (cupo asegurado con la firma; hay 3 libres de 4); visitas hasta 10 p.m. + pernoctación $10.000/noche, máx. 5; casa compartida + reglas (aceptó) + requisitos + codeudor | **Visita vie 4 dic, 11:00 a.m.** — pidió la dirección |
+| 39 | **Alejandra (2 dic)** | 2 dic | 1 (hijo de visita ocasional) | Lo antes posible / este fin de semana | Moto; pidió garantía de cupo y preguntó por visitas | Moto $65.000 (cupo asegurado con la firma; hay 3 libres de 4); visitas hasta 10 p.m. + pernoctación $10.000/noche, máx. 5; casa compartida + reglas (aceptó) + requisitos + codeudor | ❌ 3 dic: canceló al recibir la confirmación — "ya conseguí uno que me queda mejor por la ubicación" |
 
 **Nota — codeudor dueño de empresa (Héctor, Maiser), aprobado 2026-11-29; complementada el 2026-12-03 con la evaluación conjunta (ver ficha, requisito 7):** mismos requisitos que un empleado en documentos equivalentes y de fácil acceso: cédula + extractos de 3 meses (en vez de carta laboral) + certificado de Cámara de Comercio en línea (en vez de la llamada al empleador; ~$8.000, lo puede sacar cualquiera con el NIT) + DataCrédito/TransUnion en PDF con nombre. Sin RUT, declaración de renta ni bienes embargables.
 
-**Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m. David (29 nov): vie 4 dic, 10:00 a.m. Alejandra (2 dic): vie 4 dic, 11:00 a.m.
+**Agenda lun 30 nov (en armado):** E Castro (9:30 a.m. o 5:00 p.m.), Maiser + compañero (por confirmar), Paola (por confirmar). Dubier: vie 4 dic, 9:00 a.m. David (29 nov): vie 4 dic, 10:00 a.m. Alejandra (2 dic): canceló (3 dic).
 
 **Actualización 2026-12-01:**
 - **Héctor (#8) → 201 (Hab 4).** Documentos completos el 1 dic (incluidos extractos ago–oct y cédula del codeudor; Felipe los revisa). 2 dic: borrador de contrato + pagaré para autenticar. Firma esperada vie 4–lun 7 dic; entrada 15–20 dic. La 202 (Hab 3) sigue publicada. Su firma es el gatillo de la inversión de diciembre.
