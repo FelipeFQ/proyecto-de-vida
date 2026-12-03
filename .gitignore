@@ -18,6 +18,5 @@ __pycache__/
 ~$*
 .~lock.*
 
-# Documentos con datos personales (cédulas, pasaportes, cuentas): solo en local
-finanzas/clarita/Contrato_*
-finanzas/clarita/Pagare_*
+# Los contratos y pagarés de La Clarita sí se suben (3 dic 2026). Ejemplo firmado por otra persona: solo en local
+finanzas/clarita/Pagare_muestra.pdf
