@@ -118,6 +118,15 @@ Cuenta de la casa (Nu abuela): Principal $2.962.047 · Reparaciones $27.525 · P
 
 **Retorno:** 201 ~$950k/mes, 303 ~$700k/mes, lavadora ~$100k/mes para los abuelos → ~$1,75M/mes; recuperación ~9–10 meses. A 12 cuotas (~$1,22M/mes) la casa paga sola las compras desde 4 habitaciones ocupadas.
 
+## DICIEMBRE 2026 — PRECIERRE (sesión Consejero 2026-12-16)
+- **Aumento de cupo en Occidente: el abuelo no lo autorizó.** Se trabaja pagando saldos para liberar cupo. El abuelo pagó la deuda completa de Occidente con sus ahorros; las cuotas de Nu abuela ($419.050, 8 dic) y Nu abuelo ($381.557, 14 dic) salieron del Principal de la cuenta de la casa.
+- **Préstamo de mamá: 1.ª cuota $1.323.132 pagada el 16 dic** desde el Principal (quedó en $848.195).
+- **Occidente (estimado con la tabla de Mobiliario):** compras $5.852.000 = Hab 4 $5.337.100 + TV de la 303 $492.900 + 2 pares de vasos para las Hab 5–6 $22.000 → cupo libre ~$1.512.000. Nu abuela: disponible $412.402 (deuda $1.387.598). Nu abuelo: disponible $664.393 (deuda $2.935.607).
+- **Lavandería:** lavadora-secadora Electrolux 14/8 kg FLWD12AU $2.459.900 (Occidente, 12 cuotas sin interés) + monedero por tiempo $1.300.000 (Nu abuelo). Pagos para liberar cupo, de los ahorros: **Occidente $1.100.000 + Nu abuelo $660.000 = $1.760.000**. Tarifa: lavar $6.000 (1 ficha) · lavar y secar $12.000 (2 fichas); el tiempo de la ficha se fija con el manual. Antes de pagar el monedero, confirmar con el fabricante: que sume el tiempo de varias fichas, qué pasa si el tiempo se acaba a mitad de ciclo, que aguante la potencia del secado (~2.000 W) y que use fichas.
+- **Cuentas de dic (con los pagos esperados: 301 el 16, Klaüs el 19, Héctor el 20; canon de Héctor $1.400.000 por el tamaño):** arriendos $5.865.000 − servicios $523.900 (Enel $340.240 con $18.754 de cobro adicional por consumo, Vanti $52.180, ETB $131.480; los pagó Felipe) − aseo $310.000 (2 visitas de Gloria × $155.000 con comidas; las pagó Felipe) − predial $66.667 (4/6) − reparaciones 4 % $234.600 → neto $4.729.833 → comisión $1.182.458; abuelos $3.547.375. Reparación del mes: llave $60.000 (pagada por Felipe, de la reserva).
+- **Por devolver a Felipe de los ahorros: $401.000** = reembolso #3 de nov $207.000 + lavado de cortinas Hab 4 $99.000 + copias de llaves Hab 3 y 4 y candado $95.000.
+- Imágenes para el abuelo en `finanzas/clarita/soportes/*diciembre_2026.png`.
+
 ## HISTORIAL DE ACTUALIZACIONES
 - Abril 2026: Documento creado con datos base reales.
 - Sep 2026 (30): Rendición de cuentas construida con 24 pagos soportados. Capacidad corregida a 7 habitaciones. El modelo de comisión 10/20/30% sobre neto reemplaza la referencia del 25%. Préstamo de mamá documentado. Lavandería con monedero.
