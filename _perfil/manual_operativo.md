@@ -15,6 +15,7 @@
 | **Distancia La Clarita** | Tenjo ↔ Engativá: 1 h mínimo, 2 h en hora pico, por sentido. | Solo lun PM + sáb AM (excepción: sprint de amoblado hasta 14 oct). Ningún viaje sin visita confirmada. Martes 15–17 h choca con el entreno de 19:00 — no proponer sin decisión explícita de Felipe. |
 | **Apuestas** | Antecedente jun 2026: apuesta grande en la elección de Colombia → deuda → préstamo de los padres (saldado). Desde 26 oct 2026, solo dentro de `finanzas/laboratorio_prediccion.md`: USD 10 por operación; el monto sube solo con confirmación estadística. | El Consejero revisa las alarmas del laboratorio en cada revisión mensual del calendario. Cualquier apuesta fuera de la matriz cierra el laboratorio. |
 | **Gatillo plan B** | Empleo pausado por decisión de enfoque. Gatillo: 30 abr 2027 con <8 clientes → búsqueda de empleo remoto. Lectura intermedia 31 ene 2027 (≥4). Alarma de caja <$1.5M. | No reabrir búsqueda de empleo antes del gatillo, pero sí nombrarlo si la lectura de enero o la alarma de caja se activan. Ver `vida/prioridades_Q4_2026.md`, sección 6. |
+| **Cuidado de la abuela** | Desde fines de nov 2026: citas médicas y urgencias impredecibles. | El plan necesita mínimos que aguanten semanas sin deep work. Pensar y borronear el escrito puede hacerse en la sala de espera; publicar va en el bloque. |
 
 ---
 
@@ -233,6 +234,7 @@ Ante cualquier idea o decisión nueva:
 | Ultimate | Entrenador nuevo + grupo (mar/jue/vie 19–21) · fisio |
 | Coaching | Fecha de charla con la administración del conjunto |
 | YouTube | ~~Día de publicación anunciado en el canal~~ (sin audiencia nadie espera — por eso YouTube era el primer frente en caerse). **Desde 2026-11-04:** Simón recibe foto del guion la noche del miércoles y el link al publicar; con el video grabado, anuncio público de la fecha (estado de WhatsApp / Instagram). Sesión con el mentor con fecha. |
+| Escritura (desde 2026-12-18, reemplaza a YouTube) | Simón recibe el link cada sábado. |
 | La Clarita | Visitas agendadas con interesados |
 | Revisión semanal | Sesión de lunes con `/consejero` + audio de 3 puntos a **Simón** (qué cumplí / qué no / qué me comprometo). Simón aceptó el 2026-10-05; él pregunta el lunes siguiente por los compromisos. Plan B si deja de funcionar: otro amigo que Felipe ya tiene identificado. |
 

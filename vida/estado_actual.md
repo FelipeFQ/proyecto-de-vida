@@ -11,7 +11,7 @@
 |---|---|---|
 | **1. Rendimiento** | Sueño consistente · horarios ordenados (Calendar ordenado) · rutina de fuerza robusta | Comer a las horas que tocan para no afectar el sueño. **Indicación de Sonia (fisio):** retomar ya el fortalecimiento con rutinas de fuerza estructuradas. Parte del problema es debilidad muscular: core/abdomen, cadena posterior, hombro y tren inferior. |
 | **2. Observación** | Silencio y reflexión · orden financiero · escritura constante | Regla del celular: si lo toma sin un propósito concreto, medita 7 min y escribe. Pagos en Calendar (Pagos L.C. + Pagos Personales, 19 nov). Una nota en el celular para los pagos en efectivo, revisada cada semana. |
-| **3. Acción** | Trabajo diario en las metas de coaching (prioridad: videos, para ganar elocuencia frente a la cámara y al hablar) · lectura constante | 30 min o unas pocas páginas al día. Libro actual: *Tribes: We Need You to Lead Us* (Seth Godin), empezado el 19 nov. Los libros sobre el negocio de coaching comprados durante la etapa de La Clarita están pendientes. |
+| **3. Acción** | Trabajo diario en las metas de coaching (prioridad: un escrito semanal publicado — desde 2026-12-18 reemplaza a los videos) · lectura constante | 30 min o unas pocas páginas al día. Libro actual: *Tribes: We Need You to Lead Us* (Seth Godin), empezado el 19 nov. Los libros sobre el negocio de coaching comprados durante la etapa de La Clarita están pendientes. |
 
 **Letrero de Carmen de Apicalá (19 nov, en Calendar):** sáb 28 nov 9–12, diseño del letrero y los volantes · lun 30 nov enviar el diseño a la imprenta y adelantar el pago (incluye los volantes para la portería) · vie 4 dic, fecha máxima para que esté listo · semana del 14 al 20 dic (idealmente a más tardar el 15) viaje con el hermano de Felipe, que viene de Medellín, para instalarlo y dejar los volantes.
 
@@ -24,6 +24,7 @@
 | Ítem | Estado |
 |---|---|
 | **Clientes activos** | 1 — Juana ($300k/mes, subió desde $170k; paga del 1 al 5, revisión el día 5 en Calendar). **Horario desde el 21 nov 2026: sábados** (el domingo si trabaja ese sábado; la hora está por definir). Acordado con ella el 19 nov. No pasó a la especialización de la Nacional. *(El horario de mié 7–8 queda sin efecto.)* |
+| **Charla + escritos (2026-12-18)** | Charla sáb 23 ene 2027 confirmada. Escritos en Substack gratis el 2, 9 y 16 ene, sobre los 3 grupos de hábitos y la tesis del entorno, cada uno cerrando con invitación a la charla o al diagnóstico; el del 16 es la invitación final. Productos pagados solo después de la charla y con preventa (5 pagos → se escribe). Sin web propia ni gasto en herramientas. |
 | **Primer cliente histórico** | Noviembre 2025 (antes del lanzamiento formal de Método Cimientos en abril 2026) |
 | **Ingresos coaching** | $300k/mes (bajó de $470k tras no-fit de Luisa). Juana no pagó oct: paga oct + nov ($600k) del 1 al 5 nov. |
 | **Meta Q2 (ajustada)** | ✅ CUMPLIDA — Juana + Luisa activas |
