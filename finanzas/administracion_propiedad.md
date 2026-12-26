@@ -127,6 +127,16 @@ Cuenta de la casa (Nu abuela): Principal $2.962.047 · Reparaciones $27.525 · P
 - **Por devolver a Felipe de los ahorros: $401.000** = reembolso #3 de nov $207.000 + lavado de cortinas Hab 4 $99.000 + copias de llaves Hab 3 y 4 y candado $95.000.
 - Imágenes para el abuelo en `finanzas/clarita/soportes/*diciembre_2026.png`.
 
+## DICIEMBRE 2026 — CIERRE (sesión Consejero 2026-12-25; reemplaza las cifras del precierre)
+- **Arriendos $5.915.000:** Javier $1.250.000 + 301 $1.865.000 (pagó después del 16 → recargo $50.000, cuenta como arriendo) + Klaüs 202 $1.400.000 + Héctor 201 $1.400.000 ($400.000 en efectivo: Felipe pasó $283.500 a la cuenta y se quedó $116.500, que se le descuentan).
+- **Neto:** − servicios $523.900 − aseo $310.000 (2 visitas, comidas ~$45.000 c/u) − predial $66.667 − reparaciones 4 % $236.600 = **$4.777.833 → comisión $1.194.458; abuelos $3.583.375.** El acueducto de diciembre se paga en enero (entra en las cuentas de enero).
+- **Reparaciones del mes (de la reserva, pagadas por Felipe):** llave $60.000 + acoples $30.000 = $90.000.
+- **Saldos Nu abuela al 25 dic:** Principal $850.068 · Reparaciones $27.687 · Predial $67.347 · Temporal $5.804.196 (incluye $5.696 de rendimientos; no falta plata).
+- **Reparto del Temporal:** a Felipe **$2.001.858** (comisión + servicios + aseo + reparaciones − $116.500 de efectivo) · Predial $66.667 · Reparaciones $146.600 · Principal $3.589.071. Bolsillos después: Principal $4.439.139 · Reparaciones $174.287 · Predial $134.014 (total $4.747.440). En enero sale la 2.ª cuota del préstamo ($1.323.132) → Principal $3.116.007.
+- **Por devolver a Felipe de los ahorros: $542.000** = reembolso #3 $207.000 + cortinas Hab 4 $99.000 + llaves Hab 3 y 4 y candado $61.000 ($95.000 − $34.000 devueltos por llaves defectuosas) + llaves especiales de cerrajería $175.000.
+- **Lavandería comprada** (lavadora Electrolux + monedero); llegan los primeros días de enero. La imagen de la cuenta de la casa muestra el préstamo y no las tarjetas (decisión de Felipe).
+- Excel: Registro Mensual fila dic + hoja "Liquidación Dic 2026" (controles en 0). Imágenes actualizadas en `soportes/*diciembre_2026.png`.
+
 ## HISTORIAL DE ACTUALIZACIONES
 - Abril 2026: Documento creado con datos base reales.
 - Sep 2026 (30): Rendición de cuentas construida con 24 pagos soportados. Capacidad corregida a 7 habitaciones. El modelo de comisión 10/20/30% sobre neto reemplaza la referencia del 25%. Préstamo de mamá documentado. Lavandería con monedero.
